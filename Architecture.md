@@ -39,6 +39,7 @@ Flototext is built with a modular architecture separating concerns into distinct
 | `audio_recorder.py` | Microphone capture | sounddevice |
 | `transcriber.py` | Speech-to-text AI | qwen-asr |
 | `text_inserter.py` | Clipboard + paste | pyperclip, pyautogui |
+| `text_corrector.py` | Custom word corrections | - |
 
 ### Storage Module (`flototext/storage/`)
 
@@ -61,8 +62,9 @@ Flototext is built with a modular architecture separating concerns into distinct
 2. **Recording** → AudioRecorder captures 16kHz mono audio
 3. **F2 Released** → AudioRecorder returns numpy array
 4. **Transcription** → Transcriber processes with Qwen3-ASR
-5. **Storage** → Database saves transcription
-6. **Output** → TextInserter copies to clipboard + Ctrl+V
+5. **Correction** → TextCorrector applies custom word replacements
+6. **Storage** → Database saves transcription
+7. **Output** → TextInserter copies to clipboard + Ctrl+V
 
 ## Database Schema
 

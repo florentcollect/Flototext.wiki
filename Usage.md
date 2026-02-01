@@ -28,9 +28,37 @@ The tray icon (bottom-right corner) shows the current state:
 Right-click the tray icon to access:
 
 - **Copy last transcription**: Copy your last transcription to clipboard (useful if you were in the wrong window)
+- **Edit dictionary**: Open the custom words dictionary for corrections
 - **Sounds**: Toggle audio feedback on/off
 - **Notifications**: Toggle Windows notifications on/off
 - **Quit**: Close Flototext
+
+## Custom Dictionary
+
+If certain words are frequently misrecognized (technical terms, names, etc.), you can create custom corrections.
+
+### Setting Up
+
+1. Right-click tray icon → **Edit dictionary**
+2. Add corrections in JSON format:
+
+```json
+{
+  "corrections": {
+    "clode": "Claude",
+    "anthropique": "Anthropic",
+    "pie torche": "PyTorch"
+  }
+}
+```
+
+3. Save the file - corrections are applied immediately
+
+### How It Works
+
+- **Keys**: What the ASR outputs (case-insensitive)
+- **Values**: The correct spelling you want
+- Corrections preserve capitalization when possible
 
 ## Supported Languages
 

@@ -37,9 +37,25 @@ pip install -r requirements.txt
 pip install torch torchaudio --index-url https://download.pytorch.org/whl/cu121
 ```
 
-### 5. Run Windows Installer
+### 5. Configure Auto-Start (Windows Startup)
 
-Double-click **`install.bat`** (right-click → Run as administrator)
+To have Flototext start automatically when Windows boots:
+
+**Option A: Using install.bat (Recommended)**
+1. Right-click **`install.bat`** → **Run as administrator**
+2. This registers Flototext in Windows startup
+
+**Option B: Manual method (if Option A doesn't work)**
+1. Open PowerShell
+2. Run this command:
+```powershell
+powershell -ExecutionPolicy Bypass -File "C:\path\to\Flototext\create_shortcut.ps1"
+```
+(Replace `C:\path\to\Flototext` with your actual Flototext folder path)
+
+**Verify auto-start is configured:**
+- Go to **Settings → Apps → Startup**
+- Look for **start-flototext.bat** - it should be enabled
 
 This will:
 - Configure Flototext to start automatically with Windows

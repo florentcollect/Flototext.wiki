@@ -31,7 +31,17 @@ Right-click the tray icon to access:
 - **Edit dictionary**: Open the custom words dictionary for corrections
 - **Sounds**: Toggle audio feedback on/off
 - **Notifications**: Toggle Windows notifications on/off
+- **Mute during recording**: Toggle auto-mute of system audio while recording
 - **Quit**: Close Flototext
+
+## Auto-Mute Feature
+
+When enabled (default), system audio is automatically muted while recording. This prevents:
+- Notification sounds from interfering with your voice
+- Music or video playback from being transcribed
+- Other background sounds from affecting quality
+
+Audio is automatically restored when you release F2.
 
 ## Custom Dictionary
 

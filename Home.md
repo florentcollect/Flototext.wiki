@@ -14,6 +14,7 @@
 - **52 Languages**: Powered by Qwen3-ASR-1.7B
 - **Auto-paste**: Text inserted at cursor position
 - **Custom Dictionary**: Fix misrecognized words with your own corrections
+- **Auto-mute**: System audio muted during recording to prevent interference
 - **System tray**: Minimal footprint, always accessible
 - **History**: 7-day transcription retention
 

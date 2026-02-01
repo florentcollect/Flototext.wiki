@@ -23,6 +23,7 @@
 - [[Installation]] - Complete setup guide
 - [[Usage]] - How to use Flototext
 - [[Configuration]] - Customize settings
+- [[Localization]] - Change language, add translations
 - [[Troubleshooting]] - Common issues and solutions
 - [[Architecture]] - Technical overview
 

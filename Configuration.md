@@ -36,7 +36,6 @@ class ModelConfig:
     device: str = "cuda:0"         # GPU device
     dtype: str = "bfloat16"        # Model precision
     max_new_tokens: int = 512      # Max transcription length
-    language: str = "French"       # Default language
 ```
 
 ### UI Settings
@@ -45,9 +44,28 @@ class ModelConfig:
 @dataclass
 class UIConfig:
     app_name: str = "Flototext"
+    language: str = "fr"              # UI and ASR language (fr, en, etc.)
     show_notifications: bool = True   # Windows notifications
     play_sounds: bool = False         # Audio feedback
+    mute_during_recording: bool = True # Mute system audio while recording
 ```
+
+## Changing the Language
+
+The language can be changed in two ways:
+
+### Via Tray Menu (Recommended)
+
+Right-click on the tray icon → **Language** → Select your language
+
+### Via Configuration
+
+1. Open `flototext/config.py`
+2. Find `language: str = "fr"`
+3. Change to your language code (e.g., `"en"` for English)
+4. Restart Flototext
+
+See [[Localization]] for adding new languages.
 
 ## Changing the Hotkey
 
